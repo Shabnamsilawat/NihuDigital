@@ -1,0 +1,276 @@
+:root {
+  --yellow: #fec600;
+  --blue: #09316f;
+  --dark: #111;
+  --bg: #f7f1ec;
+}
+
+/* GLOBAL */
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+a.nav-link{
+      font-size: 14px !important;
+}
+/* LOGO */
+.logo {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--blue);
+}
+.logo span {
+  color: var(--yellow);
+}
+
+/* NAV LINKS */
+.nav-link {
+  color: #111 !important;
+  text-decoration: none !important;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: var(--yellow) !important;
+}
+
+/* Hamburger icon color */
+.navbar-toggler {
+  border: none;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* HERO */
+.hero-section {
+  padding: 80px 0 100px;
+}
+
+.hero-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 48px;
+  line-height: 1.25;
+}
+.hero-title span {
+  color: var(--yellow);
+}
+
+.hero-desc {
+  max-width: 520px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* BUTTONS */
+.hero-primary,
+.hero-outline {
+  padding: 18px 38px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 999px;
+  border: 2px solid #111;
+}
+
+/* Primary */
+.hero-primary {
+  background: #111;
+  color: #fff;
+}
+.hero-primary:hover {
+  background: var(--yellow);
+  border-color: var(--yellow);
+  color: #111;
+}
+
+/* Outline */
+.hero-outline {
+  background: transparent;
+  color: #111;
+}
+.hero-outline:hover {
+  background: transparent;
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
+
+/* RIGHT VISUAL */
+.hero-visual {
+  position: relative;
+  width: 540px;
+  height: 520px;
+}
+
+/* IMAGE STACK */
+.image-stack {
+  position: absolute;
+  top: 90px;
+  left: 90px;
+}
+.hero-img {
+  background: #e0e0e0;
+  border-radius: 22px;
+}
+.top-img {
+  width: 260px;
+  height: 180px;
+}
+.bottom-img {
+  width: 360px;
+  height: 220px;
+  margin-top: 22px;
+}
+
+/* STATS */
+.stat {
+  position: absolute;
+  padding: 18px;
+  border-radius: 16px;
+  font-size: 13px;
+}
+.stat h4 {
+  margin: 6px 0;
+}
+
+.yellow { background: var(--yellow); }
+.blue { background: var(--blue); color: #fff; }
+
+.stat-join {
+  top: 0;
+  left: 0;
+  width: 220px;
+}
+
+.stat-stack {
+  position: absolute;
+  top: 70px;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.stat-stack .stat {
+  position: static;
+  width: 190px;
+}
+
+.stat-growth {
+  right: 0;
+  bottom: 0;
+  width: 190px;
+}
+
+/* AVATARS */
+.avatar {
+  width: 28px;
+  height: 28px;
+  background: #000;
+  border-radius: 50%;
+}
+
+/* ===================================== */
+/* LAPTOP / SMALL DESKTOP (992px–1200px) */
+/* ===================================== */
+@media (min-width: 993px) and (max-width: 1119px) {
+
+
+  /* Hero spacing */
+  .hero-section {
+    padding: 70px 0 90px;
+  }
+
+  /* Left content */
+  .hero-title {
+    font-size: 42px;
+    line-height: 1.25;
+  }
+
+  .hero-desc {
+    max-width: 480px;
+  }
+
+  /* Buttons slightly tighter */
+  .hero-primary,
+  .hero-outline {
+    padding: 16px 32px;
+    font-size: 13.5px;
+  }
+
+  /* Right visual scale down */
+  .hero-visual {
+    width: 480px;
+    height: 480px;
+  }
+
+  /* Image stack alignment */
+  .image-stack {
+    top: 80px;
+    left: 70px;
+  }
+
+  .top-img {
+    width: 240px;
+    height: 165px;
+  }
+
+  .bottom-img {
+    width: 330px;
+    height: 205px;
+  }
+
+  /* Blue stat cards */
+  .stat-stack {
+    top: 60px;
+    gap: 16px;
+  }
+
+  .stat-stack .stat {
+    width: 175px;
+    padding: 16px;
+  }
+
+  /* Yellow cards */
+  .stat-join {
+    width: 200px;
+    padding: 18px;
+  }
+
+  .stat-growth {
+    width: 175px;
+    padding: 16px;
+  }
+}
+
+/* MOBILE FIXES */
+@media (max-width: 992px) {
+  .hero-title { font-size: 38px; }
+  .hero-visual { margin-top: 60px; }
+}
+
+@media (max-width: 768px) {
+  .hero-title { font-size: 32px; }
+  .hero-visual {
+    width: 100%;
+    height: auto;
+  }
+
+  .image-stack,
+  .stat,
+  .stat-stack,
+  .stat-growth {
+    position: static;
+  }
+
+  .stat-stack {
+    margin-top: 24px;
+    align-items: center;
+  }
+
+  .stat,
+  .stat-growth {
+    max-width: 320px;
+    margin: auto;
+  }
+}
